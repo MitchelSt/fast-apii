@@ -18,11 +18,6 @@ items = {
 }
 
 
-@app.get("/")
-def read_root():
-    return {"Hello": "World"}
-
-
 # Alle items ophalen
 @app.get("/items")
 def get_items():
